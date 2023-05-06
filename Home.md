@@ -1,42 +1,28 @@
-[index_classes.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412866/index_classes.md)
-[index_examples.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412869/index_examples.md)
-[index_files.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412870/index_files.md)
-[index_groups.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412871/index_groups.md)
-[index_namespaces.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412872/index_namespaces.md)
-[index_pages.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412873/index_pages.md)
-[abstractbitshiftbox_8cpp.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412876/abstractbitshiftbox_8cpp.md)
-[abstractbitshiftbox_8h.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412877/abstractbitshiftbox_8h.md)
-[abstractbox_8cpp.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412878/abstractbox_8cpp.md)
-[abstractbox_8h.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412879/abstractbox_8h.md)
-[cipheranalyzer_8cpp.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412880/cipheranalyzer_8cpp.md)
-[cipheranalyzer_8h.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412881/cipheranalyzer_8h.md)
-[dir_0c26bd22f254302c4dfbaa95bf527e9d.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412882/dir_0c26bd22f254302c4dfbaa95bf527e9d.md)
-[dir_68267d1309a1af8e8297ef4c3efbcdba.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412883/dir_68267d1309a1af8e8297ef4c3efbcdba.md)
-[dir_ac1800a639d54d4de3ed7d75359d76ee.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412884/dir_ac1800a639d54d4de3ed7d75359d76ee.md)
-[ebox_8cpp.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412885/ebox_8cpp.md)
-[ebox_8h.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412886/ebox_8h.md)
-[helpers_8cpp.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412887/helpers_8cpp.md)
-[helpers_8h.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412888/helpers_8h.md)
-[identitybox_8cpp.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412889/identitybox_8cpp.md)
-[identitybox_8h.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412890/identitybox_8h.md)
-[pbox_8cpp.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412891/pbox_8cpp.md)
-[pbox_8h.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412892/pbox_8h.md)
-[roundfunction_8cpp.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412893/roundfunction_8cpp.md)
-[roundfunction_8h.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412894/roundfunction_8h.md)
-[sbox_8cpp.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412895/sbox_8cpp.md)
-[sbox_8h.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412896/sbox_8h.md)
-[xorbox_8cpp.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412897/xorbox_8cpp.md)
-[xorbox_8h.md](https://github.com/GabiTulba/GenericCryptanalyzer
-[classAbstractBitShiftBox.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412899/classAbstractBitShiftBox.md)
-[classAbstractBox.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412900/classAbstractBox.md)
-[classCipherAnalyzer.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412901/classCipherAnalyzer.md)
-[classEBox.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412902/classEBox.md)
-[classIdentityBox.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412903/classIdentityBox.md)
-[classPBox.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412904/classPBox.md)
-[classRoundFunction.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412905/classRoundFunction.md)
-[classSBox.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412906/classSBox.md)
-[classXorBox.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412907/classXorBox.md)
-[structBitsRange.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412908/structBitsRange.md)
-/files/11412898/xorbox_8h.md)
-[namespaceboost.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412909/namespaceboost.md)
-[namespacestd.md](https://github.com/GabiTulba/GenericCryptanalyzer/files/11412910/namespacestd.md)
+---
+title: Classes
+
+---
+
+# Classes
+
+
+
+
+* **class [AbstractBitShiftBox](Classes/classAbstractBitShiftBox.md)** <br>An [AbstractBitShiftBox]() represents a generic box that transforms input in output by shifting bits around. 
+* **class [AbstractBox](Classes/classAbstractBox.md)** <br>An [AbstractBox]() represents an abstract idea of a block cipher component such as a Pbox, Sbox, Xor, Addition, etc. A cipher is composed of multiple such `boxes` that communicate with each other through connections. 
+* **struct [BitsRange](Classes/structBitsRange.md)** <br>[BitsRange]() represents a way to represent a subrange of bits of a box. 
+* **class [CipherAnalyzer](Classes/classCipherAnalyzer.md)** 
+* **class [EBox](Classes/classEBox.md)** <br>An [EBox]() is a box that takes the input bits and expands them to the output by using some of multiple times. 
+* **class [IdentityBox](Classes/classIdentityBox.md)** <br>An [IdentityBox]() is a box that represents the identity function `out_bits[i] = in_bits[i]`. An [IdentityBox]() is useful as an accumulator for bits from multiple previous boxes which will then be sent to multiple following boxes. 
+* **class [PBox](Classes/classPBox.md)** <br>A [PBox]() is a box that takes the input bits and permutes them to get the output. 
+* **class [RoundFunction](Classes/classRoundFunction.md)** <br>The [RoundFunction]() class. 
+* **class [SBox](Classes/classSBox.md)** <br>An [SBox]() is a box that applies an arbitrary substitution on the input based on a substitution table. Since the actual value of the difference between pairs of inputs will change depending on the key bytes, this is a non-deterministic element in the cipher. 
+* **class [XorBox](Classes/classXorBox.md)** <br>A [XorBox]() is a box that computes the bitwise xor of two inputs. In order to simplify the implementation the the [XorBox]() takes only one input `in_bits` but of size double of that of `out_bits`. the first half of `in_bits` represents the first of the two inputs, and the second half represents the last of the two inputs. 
+* **namespace [boost](Namespaces/namespaceboost.md)** 
+* **namespace [std](Namespaces/namespacestd.md)** 
+
+
+
+-------------------------------
+
+Updated on 2023-05-06 at 17:51:25 +0100
