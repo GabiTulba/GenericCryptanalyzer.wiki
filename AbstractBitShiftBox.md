@@ -1,7 +1,3 @@
-# AbstractBitShiftBox
-
-
-
 An [AbstractBitShiftBox]() represents a generic box that transforms input in output by shifting bits around.  [More...](#detailed-description)
 
 
