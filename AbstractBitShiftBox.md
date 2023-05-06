@@ -1,9 +1,3 @@
----
-title: AbstractBitShiftBox
-summary: An AbstractBitShiftBox represents a generic box that transforms input in output by shifting bits around. 
-
----
-
 # AbstractBitShiftBox
 
 
@@ -169,7 +163,3 @@ vector< size_t > bit_src;
 ```
 
 an array which describes what bit from the input corresponds to each bit from the output 
-
--------------------------------
-
-Updated on 2023-05-06 at 17:51:25 +0100
